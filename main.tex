@@ -1,12 +1,21 @@
-\documentclass[10pt,a4paper]{article}
+\documentclass[11pt,a4paper]{article}
 
-\input{config/selection}
-\input{profiles/\CVProfile}
-\usepackage[\CVLanguage]{babel}
+\usepackage[spanish]{babel}
 \input{config/contact}
 \usepackage{cv-style}
 
 \begin{document}
-\cvheader{\CVTitle}
-\CVContent
+\cvheader{Desarrollador de software | Full Stack}
+
+\cvsection{Proyectos destacados}
+\input{content/es/projects/radio}
+\input{content/es/projects/relay}
+\input{content/es/projects/pharmasync}
+\input{content/es/projects/youtube-downloader}
+\input{content/es/projects/riscv}
+
+\input{content/es/academic}
+\input{content/es/education}
+\input{content/es/skills}
+\input{content/es/languages}
 \end{document}

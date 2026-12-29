@@ -1,4 +1,5 @@
 /build/
+/out_dir/
 *.aux
 *.log
 *.out
